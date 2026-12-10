@@ -17,6 +17,6 @@
   "devDependencies": {
     "@types/node": "22.x",
     "typescript": "^5.0.0",
-    "rimraf": "^5.0.0"
+    "rimraf": "^6.1.4"
   }
 }
